@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-23T20:36:26.289180+00:00",
+  "processed_matches": 0,
+  "note": "Thêm RIOT_API_KEY vào GitHub Secrets để cập nhật tỷ lệ Top 4 thực tế.",
+  "comps": {
+    "Flex Fast 8 (Mẫu)": {
+      "games": 100,
+      "top4_rate": 0.56,
+      "bayesian_top4": 0.55,
+      "avg_placement": 4.1,
+      "core_units": [
+        "Golem",
+        "Rift Scuttler",
+        "Training Dummy",
+        "Voidspawn",
+        "Krug"
+      ]
+    }
+  }
+}

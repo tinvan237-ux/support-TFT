@@ -1,0 +1,1465 @@
+{
+  "set_key": "18",
+  "set_name": "Set10",
+  "synced_at": "2026-12-23T20:36:26.289180+00:00",
+  "champions": [
+    {
+      "name": "Golem",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Rift Scuttler",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Training Dummy",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Voidspawn",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Krug",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Murk Wolf",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Murkwolf",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Razorbeak",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Razorbeak",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Rift Herald",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Elder Dragon",
+      "cost": 1,
+      "traits": []
+    },
+    {
+      "name": "Gromp",
+      "cost": 2,
+      "traits": [
+        "Riftbeast",
+        "Adaptor"
+      ]
+    },
+    {
+      "name": "Murkwolf",
+      "cost": 2,
+      "traits": [
+        "Riftbeast",
+        "Ravager"
+      ]
+    },
+    {
+      "name": "Pebbles",
+      "cost": 1,
+      "traits": [
+        "Riftbeast",
+        "Invoker"
+      ]
+    },
+    {
+      "name": "Cinderling",
+      "cost": 1,
+      "traits": [
+        "Riftbeast",
+        "Hunter"
+      ]
+    },
+    {
+      "name": "Scuttlecrab",
+      "cost": 2,
+      "traits": [
+        "Riftbeast",
+        "Juggernaut"
+      ]
+    },
+    {
+      "name": "Krug",
+      "cost": 3,
+      "traits": [
+        "Riftbeast",
+        "Brawler"
+      ]
+    },
+    {
+      "name": "Sentinel",
+      "cost": 4,
+      "traits": [
+        "Riftbeast",
+        "Vanguard",
+        "Invoker"
+      ]
+    },
+    {
+      "name": "Brambleback",
+      "cost": 4,
+      "traits": [
+        "Riftbeast",
+        "Ravager"
+      ]
+    },
+    {
+      "name": "Xayah",
+      "cost": 1,
+      "traits": [
+        "Elderwood",
+        "Fae",
+        "Rapidfire"
+      ]
+    },
+    {
+      "name": "Ornn",
+      "cost": 1,
+      "traits": [
+        "Elderwood",
+        "Defender"
+      ]
+    },
+    {
+      "name": "Nidalee",
+      "cost": 4,
+      "traits": [
+        "Primal",
+        "Adaptor"
+      ]
+    },
+    {
+      "name": "Hecarim",
+      "cost": 3,
+      "traits": [
+        "Elderwood",
+        "Vanguard"
+      ]
+    },
+    {
+      "name": "Ezreal",
+      "cost": 4,
+      "traits": [
+        "Elderwood",
+        "Executioner"
+      ]
+    },
+    {
+      "name": "Azir",
+      "cost": 3,
+      "traits": [
+        "Blackthorn",
+        "Executioner",
+        "Summoner"
+      ]
+    },
+    {
+      "name": "Rek'Sai",
+      "cost": 1,
+      "traits": [
+        "Blackthorn",
+        "Brawler"
+      ]
+    },
+    {
+      "name": "Veigar",
+      "cost": 1,
+      "traits": [
+        "Blackthorn",
+        "Sprykin",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "Maokai",
+      "cost": 5,
+      "traits": [
+        "Old Growth",
+        "Juggernaut"
+      ]
+    },
+    {
+      "name": "Malphite",
+      "cost": 4,
+      "traits": [
+        "Blackthorn",
+        "Monolith"
+      ]
+    },
+    {
+      "name": "Yorick",
+      "cost": 1,
+      "traits": [
+        "Blossom",
+        "Juggernaut",
+        "Summoner"
+      ]
+    },
+    {
+      "name": "Yunara",
+      "cost": 2,
+      "traits": [
+        "Blossom",
+        "Executioner"
+      ]
+    },
+    {
+      "name": "Sett",
+      "cost": 4,
+      "traits": [
+        "Blossom",
+        "Brawler"
+      ]
+    },
+    {
+      "name": "Ahri",
+      "cost": 4,
+      "traits": [
+        "Blossom",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "Ashe",
+      "cost": 5,
+      "traits": [
+        "Blossom",
+        "Hunter"
+      ]
+    },
+    {
+      "name": "Elise",
+      "cost": 2,
+      "traits": [
+        "Coven",
+        "Vanguard"
+      ]
+    },
+    {
+      "name": "Caitlyn",
+      "cost": 2,
+      "traits": [
+        "Coven",
+        "Hunter"
+      ]
+    },
+    {
+      "name": "Cassiopeia",
+      "cost": 3,
+      "traits": [
+        "Coven",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "Morgana",
+      "cost": 4,
+      "traits": [
+        "Coven",
+        "Invoker"
+      ]
+    },
+    {
+      "name": "Rakan",
+      "cost": 1,
+      "traits": [
+        "Fae",
+        "Juggernaut",
+        "Vanguard"
+      ]
+    },
+    {
+      "name": "Lillia",
+      "cost": 4,
+      "traits": [
+        "Fae",
+        "Defender"
+      ]
+    },
+    {
+      "name": "Kobuko",
+      "cost": 1,
+      "traits": [
+        "Sprykin",
+        "Brawler"
+      ]
+    },
+    {
+      "name": "Teemo",
+      "cost": 2,
+      "traits": [
+        "Sprykin",
+        "Invoker"
+      ]
+    },
+    {
+      "name": "Rammus",
+      "cost": 3,
+      "traits": [
+        "Sprykin",
+        "Defender"
+      ]
+    },
+    {
+      "name": "Gnar",
+      "cost": 5,
+      "traits": [
+        "Elderwood",
+        "Sprykin",
+        "Brawler"
+      ]
+    },
+    {
+      "name": "Tristana",
+      "cost": 3,
+      "traits": [
+        "Fae",
+        "Sprykin",
+        "Hunter"
+      ]
+    },
+    {
+      "name": "Sivir",
+      "cost": 4,
+      "traits": [
+        "Primal",
+        "Hunter"
+      ]
+    },
+    {
+      "name": "Vi",
+      "cost": 3,
+      "traits": [
+        "Primal",
+        "Juggernaut"
+      ]
+    },
+    {
+      "name": "Akali",
+      "cost": 1,
+      "traits": [
+        "Inferno",
+        "Adaptor",
+        "Ravager"
+      ]
+    },
+    {
+      "name": "Varus",
+      "cost": 1,
+      "traits": [
+        "Inferno",
+        "Rapidfire"
+      ]
+    },
+    {
+      "name": "Amumu",
+      "cost": 4,
+      "traits": [
+        "Inferno",
+        "Juggernaut"
+      ]
+    },
+    {
+      "name": "Kennen",
+      "cost": 5,
+      "traits": [
+        "Inferno",
+        "Executioner"
+      ]
+    },
+    {
+      "name": "Aphelios",
+      "cost": 4,
+      "traits": [
+        "Lunar",
+        "Rapidfire"
+      ]
+    },
+    {
+      "name": "Diana",
+      "cost": 3,
+      "traits": [
+        "Lunar",
+        "Ravager",
+        "Vanguard"
+      ]
+    },
+    {
+      "name": "Alune",
+      "cost": 5,
+      "traits": [
+        "Attuned",
+        "Lunar",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "Leona",
+      "cost": 1,
+      "traits": [
+        "Solar",
+        "Defender"
+      ]
+    },
+    {
+      "name": "Kayle",
+      "cost": 2,
+      "traits": [
+        "Solar",
+        "Rapidfire"
+      ]
+    },
+    {
+      "name": "Sejuani",
+      "cost": 2,
+      "traits": [
+        "Solar",
+        "Juggernaut"
+      ]
+    },
+    {
+      "name": "Kha'Zix",
+      "cost": 3,
+      "traits": [
+        "Rival"
+      ]
+    },
+    {
+      "name": "Rengar",
+      "cost": 3,
+      "traits": [
+        "Rival"
+      ]
+    },
+    {
+      "name": "Kog'Maw",
+      "cost": 3,
+      "traits": [
+        "Caustic",
+        "Adaptor",
+        "Invoker"
+      ]
+    },
+    {
+      "name": "Zyra",
+      "cost": 4,
+      "traits": [
+        "Thornmaiden",
+        "Summoner"
+      ]
+    },
+    {
+      "name": "Fiddlesticks",
+      "cost": 3,
+      "traits": [
+        "Flora Fatalis",
+        "Defender",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "Soraka",
+      "cost": 4,
+      "traits": [
+        "Flora Fatalis",
+        "Executioner"
+      ]
+    },
+    {
+      "name": "Taric",
+      "cost": 5,
+      "traits": [
+        "Emerald Aspect",
+        "Vanguard"
+      ]
+    },
+    {
+      "name": "Ivern",
+      "cost": 5,
+      "traits": [
+        "Greenfather"
+      ]
+    },
+    {
+      "name": "Lux",
+      "cost": 5,
+      "traits": [
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Alistar",
+      "cost": 2,
+      "traits": [
+        "Elderwood",
+        "Brawler"
+      ]
+    },
+    {
+      "name": "Draven",
+      "cost": 5,
+      "traits": [
+        "Bounty Seeker"
+      ]
+    },
+    {
+      "name": "Elder Dragon",
+      "cost": 5,
+      "traits": [
+        "Apex Predator",
+        "Riftbeast"
+      ]
+    },
+    {
+      "name": "Karma",
+      "cost": 1,
+      "traits": [
+        "Blossom",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "LeBlanc",
+      "cost": 2,
+      "traits": [
+        "Elderwood",
+        "Spellweaver"
+      ]
+    },
+    {
+      "name": "Master Yi",
+      "cost": 3,
+      "traits": [
+        "Blossom",
+        "Adaptor"
+      ]
+    },
+    {
+      "name": "Shen",
+      "cost": 2,
+      "traits": [
+        "Inferno",
+        "Defender"
+      ]
+    },
+    {
+      "name": "Warwick",
+      "cost": 2,
+      "traits": [
+        "Blackthorn",
+        "Ravager"
+      ]
+    },
+    {
+      "name": "Camille",
+      "cost": 1,
+      "traits": [
+        "Coven",
+        "Ravager"
+      ]
+    },
+    {
+      "name": "Lux (Blackthorn)",
+      "cost": 5,
+      "traits": [
+        "Blackthorn",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Blossom)",
+      "cost": 5,
+      "traits": [
+        "Blossom",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Coven)",
+      "cost": 5,
+      "traits": [
+        "Coven",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Elderwood)",
+      "cost": 5,
+      "traits": [
+        "Elderwood",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Fae)",
+      "cost": 5,
+      "traits": [
+        "Fae",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Inferno)",
+      "cost": 5,
+      "traits": [
+        "Inferno",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Lunar)",
+      "cost": 5,
+      "traits": [
+        "Lunar",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Primal)",
+      "cost": 5,
+      "traits": [
+        "Primal",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Lux (Solar)",
+      "cost": 5,
+      "traits": [
+        "Solar",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Mama Beak",
+      "cost": 3,
+      "traits": [
+        "Riftbeast",
+        "Summoner",
+        "Rapidfire"
+      ]
+    }
+  ],
+  "augments": [
+    {
+      "name": "Trait: Reunion",
+      "desc": "When Vi casts, Ekko releases 3 afterimages towards her target dealing @EkkoAfterImageReducedDamage*100@% damage. When Ekko casts, Vi slams an earthquake towards his target dealing @ViEarthquakeReducedDamage*100@% damage.<br><br>Gain a Vi and Ekko."
+    },
+    {
+      "name": "Bruiser Crown",
+      "desc": "Gain a Bruiser Emblem, a Redemption, and a Sett."
+    },
+    {
+      "name": "Crimson Pact",
+      "desc": "Gain a Vladimir. Your strongest Vladimir gains +@IncRange@ Range and gains @BonusMana@ bonus Mana each attack. His Ability no longer heals but grants @TOOLTIPDamageAmp*100@% Damage Amp, deals @TOOLTIPBonusDamage*100@% bonus damage, and spreads additional damage to the nearest enemy."
+    },
+    {
+      "name": "Rocket Collection",
+      "desc": "Artillerist rockets deal @IncreasedRocketDamage*100@% increased damage. Every @RocketDamageThreshold@ rockets your Artillerists fire, gain a Collector (max @MaxItems@). Gain a Tristana and Urgot. (Rockets Fired: @TFTUnitProperty.item:TFT13_Augment_Artillerist_TotalDamage@)"
+    },
+    {
+      "name": "Trait: Unlikely Duo",
+      "desc": "Jinx and Sevika gain @AD*100@% Attack Damage and @Health@ Health. Whenever one casts, they grant the other @Mana@ mana. Sevika's arm is luckier.<br><br>Gain a Jinx and Sevika."
+    },
+    {
+      "name": "Domination",
+      "desc": "Dominators gain @ShieldPercentAS*100@% Attack Speed while shielded. When a Dominator gets a kill, all Dominators gain @ShieldAmount@ Shield for @ShieldDuration@ seconds. Gain a Cassiopeia."
+    },
+    {
+      "name": "Sniper's Nest",
+      "desc": "Snipers gain +@DamageAmp@% Damage Amp for each round fought from the same starting hex (Maximum +@MaxAmp@%). Gain a Zeri."
+    },
+    {
+      "name": "Artillerist Crown",
+      "desc": "Gain an Artillerist Emblem, a Runaan's Hurricane, and a Tristana."
+    },
+    {
+      "name": "Firelight Crest",
+      "desc": "Gain a Firelight Emblem and a Zeri."
+    },
+    {
+      "name": "Heavily Smash",
+      "desc": "Every @RefreshSeconds@ seconds, Bruisers deal @SlamPercentHealth*100@% bonus max Health bonus physical damage on their next attack. Gain a Steb and a Trundle."
+    },
+    {
+      "name": "Forbidden Magic",
+      "desc": "Every @NumTakedownsPerStack@ takedowns by Black Rose champions or Sion grant Sion permanent @SionADPercentPerStack*100@% Attack Damage and @SionHealthPerStack@ Max Health. Gain 3 Black Rose champions. (Stacks: @TFTUnitProperty.item:TFT13_Augment_Cabal_NumStacks@)"
+    },
+    {
+      "name": "Watcher Crest",
+      "desc": "Gain a Watcher Emblem and a Vander."
+    },
+    {
+      "name": "Battle Scars",
+      "desc": "Every time Watchers are attacked, they gain @IncreaseADByTakeAttack@% Attack Damage. Every time Watchers are hit by an ability, they gain @IncreaseAPByTakeSpell@ Ability Power. Gain a Vander."
+    },
+    {
+      "name": "Trait: Geniuses",
+      "desc": "When Heimerdinger casts, Ekko releases @NumEkkoAfterImages@ afterimages, each dealing @ReducedEkkoDamage*100@% damage. When Ekko casts, Heimerdinger fires @NumHeimerMissiles@ missiles, each dealing @ReducedHeimerDamage*100@% damage.<br><br>Gain a Heimerdinger, Ekko, and a Jeweled Gauntlet."
+    },
+    {
+      "name": "This WILL Work",
+      "desc": "Gain a Powder. Your strongest Powder's explosion radius is increased by two hexes, has different damage falloff, but deals @TOOLTIPONLYFriendlyDamage@% damage to ALLIES."
+    },
+    {
+      "name": "Black Rose Crown",
+      "desc": "Gain a Black Rose Emblem, a Spear of Shojin, and a Cassiopeia."
+    },
+    {
+      "name": "Conqueror Crown",
+      "desc": "Gain a Conqueror Emblem, a Last Whisper, and a Rell."
+    },
+    {
+      "name": "Trait: Betrayal",
+      "desc": "Maddie always targets Ambessa's target with her Ability and attacks. Every round where either gets at least @NumKills@ kills, gain a Maddie.<br><br>Gain a 2-star Maddie and Ambessa."
+    },
+    {
+      "name": "Enforcer Crown",
+      "desc": "Gain an Enforcer Emblem, an Infinity Edge, and a Maddie."
+    },
+    {
+      "name": "Academic Research",
+      "desc": "Whenever you build an item, gain a completed item anvil instead. That anvil always offers an Academy item and the item built. Gain @NumItems@ random components. Gain a Lux and an Ezreal."
+    },
+    {
+      "name": "Loot Explosion",
+      "desc": "Ambusher kills have a chance to drop loot, scaling with Critical Strike Chance. The value of the loot given can also critically strike, granting even more loot. Gain a Camille and a Powder."
+    },
+    {
+      "name": "Sniper Crest",
+      "desc": "Gain a Sniper Emblem and a Zeri."
+    },
+    {
+      "name": "Scrap Crown",
+      "desc": "Gain a Scrap Emblem, a Ziggs, and @NumComponents@ random components."
+    },
+    {
+      "name": "A Golden Find",
+      "desc": "Champions evolved by the Anomaly drop @GoldPerRequirement@ gold every @NumKillsRequirement@ kills. Gain @FreeRerolls@ free rerolls."
+    },
+    {
+      "name": "Pit Fighter Crown",
+      "desc": "Gain a Pit Fighter Emblem, a Sterak's Gage, and a Gangplank."
+    },
+    {
+      "name": "Law Enforcement",
+      "desc": "Enforcer champions gain @BonusAD*100@% Attack Damage. Every @WantedEnemyBreakpoint@ Wanted enemy deaths grant @BonusGoldAmount@ gold. Gain a Steb and Maddie."
+    },
+    {
+      "name": "Automata Crown",
+      "desc": "Gain an Automata Emblem, a Guardbreaker, and a Nocturne."
+    },
+    {
+      "name": "Sorcerer Crown",
+      "desc": "Gain a Sorcerer Emblem, an Adaptive Helm, and a Vladimir."
+    },
+    {
+      "name": "Mad Chemist",
+      "desc": "Gain a Singed. Your strongest Singed cannot attack but constantly runs, leaving a poison trail dealing magic damage over time. His Ability will always target himself and instead grants @TOOLTIPONLYOmnivamp@% Omnivamp and Move Speed."
+    },
+    {
+      "name": "Voidcaller",
+      "desc": "For every @Mana@ Mana Visionaries spend during combat, summon a Voidling, up to @MaxVoidlings@ Voidlings. Gain a Rell and Morgana.<br><br><rules>The Voidling has @Stage2Health@-@Stage6Health@ Health based on Stage.</rules>"
+    },
+    {
+      "name": "Firelight Crown",
+      "desc": "Gain a Firelight Emblem, a Protector's Vow, and a Scar."
+    },
+    {
+      "name": "Trait: What Could Have Been",
+      "desc": "Vander gains @MaxHealthGainPerCast@ permanent max Health each time Silco casts. Silco gains @APGainPerDeath@ permanent Ability Power each time Vander dies.<br><br>Gain a 2-star Vander, a Silco, and a Spear of Shojin."
+    },
+    {
+      "name": "Aerial Warfare",
+      "desc": "Firelight champions gain @FirelightBonusAD*100@% Attack Damage and @FirelightBonusAP@ Ability Power when they start a Firelight dash. They gain another @Bonus@% for every hex traveled that combat. Gain a Scar and Zeri."
+    },
+    {
+      "name": "Trait: Sisters",
+      "desc": "Gain the Sister Trait. When Vi scores a takedown, Jinx gains @ASBuff*100@% bonus Attack Speed for @JinxDuration@ seconds. When Jinx scores a takedown, Vi gains @ADBuff*100@% bonus Attack Damage for @ViDuration@ seconds.<br><br>Gain a Vi and Jinx."
+    },
+    {
+      "name": "Another Anomaly",
+      "desc": "After the Anomaly round on 4-6, gain an item that duplicates the chosen Anomaly Effect onto the equipped champion."
+    },
+    {
+      "name": "Quickstriker Crown",
+      "desc": "Gain a Quickstriker Emblem, a Guinsoo's Rageblade, and a Nocturne."
+    },
+    {
+      "name": "Black Rose Crest",
+      "desc": "Gain a Black Rose Emblem."
+    },
+    {
+      "name": "Visionary Crown",
+      "desc": "Gain a Visionary Emblem, a Spear of Shojin, and a Renata Glasc."
+    },
+    {
+      "name": "Shield Bash",
+      "desc": "Sentinels gain @PercGain*100@% bonus Armor and Magic Resist. Every @Interval@ seconds, their next attack deals @ResistToDamageRatio*100@% of their total resistances as magic damage. Gain a Loris."
+    },
+    {
+      "name": "Sniper Crown",
+      "desc": "Gain a Sniper Emblem, an Infinity Edge, and a Zeri."
+    },
+    {
+      "name": "Experiment Crest",
+      "desc": "Gain an Experiment Emblem and an Urgot."
+    },
+    {
+      "name": "Family Crown",
+      "desc": "Gain a Family Emblem and a Redemption."
+    },
+    {
+      "name": "Chem-Baron Crest",
+      "desc": "Gain a Chem-Baron Emblem and a Renata Glasc."
+    },
+    {
+      "name": "What You Really Are",
+      "desc": "Gain a Bloodthirster. After you deal @PlayerDamage@ damage to other players, gain a Warwick and a Sterak's Gage.<br>(Current: @TFTUnitProperty.item:TFT13_Augment_WarwickDamageCount@)<br>"
+    },
+    {
+      "name": "Glorious Evolution",
+      "desc": "Gain an Adaptive Helm. After you upgrade @NumUpgrades@ champions, gain a Viktor and a Jeweled Gauntlet.<br>(Current: @TFTUnitProperty.item:TFT13_Augment_GrantViktor@)<br>"
+    },
+    {
+      "name": "Arcane Retribution",
+      "desc": "When Sorcerers die, they deal @DeathPercentage*100@% of their Ability Power as magic damage to all adjacent units. Gain a Vladimir and Lux."
+    },
+    {
+      "name": "Sentinel Crest",
+      "desc": "Gain a Sentinel Emblem and a Rell."
+    },
+    {
+      "name": "Brutal Revenge",
+      "desc": "Gain 2 Rennis. Your strongest Renni's Ability costs @TOOLTIPManaReduction@ less and causes her to lunge towards the farthest enemy within @TOOLTIPHexDistance@ hexes, dealing @TOOLTIPAbilityDamage*100@% damage to the target and reduced damage to enemies in her path."
+    },
+    {
+      "name": "Gloves Off",
+      "desc": "Gain a Vander. Your strongest Vander gains a brand new Ability that no longer grants resistances, but deals @TOOLTIPBonusDamage*100@% increased damage and punches the target backwards, dealing @TOOLTIPONLYSplashPerc*100@% of the original damage to all enemies hit."
+    },
+    {
+      "name": "Rebel Crest",
+      "desc": "Gain a Rebel Emblem and an Akali."
+    },
+    {
+      "name": "The Mutation Survives",
+      "desc": "Experiments gain @Health*100@% Health and grant a special hex. The Experiment in the hex is killed on combat start, granting their Experiment bonus to other laboratory hexes. Gain 3 Experiment champions."
+    },
+    {
+      "name": "Noxian Guillotine",
+      "desc": "Conquerors execute enemies below @BaseExecuteThreshold@% Health. When they do, they gain @ArmorandMagicResist@ Armor and Magic Resist for the rest of combat. Gain a Darius and Draven."
+    },
+    {
+      "name": "Academy Crown",
+      "desc": "Gain an Academy Emblem and a random sponsored item."
+    },
+    {
+      "name": "Watcher Crown",
+      "desc": "Gain a Watcher Emblem, a Steadfast Heart, and a Scar."
+    },
+    {
+      "name": "Adrenaline Burst",
+      "desc": "Combat start and every @TimeBetweenProcs@ seconds, all Quickstrikers attack @AttackSpeed*100@% faster for @BuffDuration@ seconds. Gain a Nocturne and Akali."
+    },
+    {
+      "name": "Why Not Both?",
+      "desc": "While you field 2 of the same Form Swapper in different forms, both gain @BonusStats@ Ability Power, Armor, and Magic Resist, and @BonusStats@% Attack Damage. When you 3-star a Form Swapper, gain a 2-star copy. Gain a Swain and Gangplank."
+    },
+    {
+      "name": "Enforcer Crest",
+      "desc": "Gain an Enforcer Emblem."
+    },
+    {
+      "name": "Top of the Scrap Heap",
+      "desc": "Every @NumScrapItemsConverted@ components Scrap champions convert, gain a random component (max @MaxComponents@). Gain a Powder and a Trundle.<br><br>Converted: @TFTUnitProperty.item:TFT13_Augment_Scrap_NumComponents@/@NumScrapItemsConverted@"
+    },
+    {
+      "name": "Family Crest",
+      "desc": "Gain a Family Emblem."
+    },
+    {
+      "name": "Ambusher Crest",
+      "desc": "Gain an Ambusher Emblem and a Camille."
+    },
+    {
+      "name": "Quickstriker Crest",
+      "desc": "Gain a Quickstriker Emblem and an Akali."
+    },
+    {
+      "name": "Welcome to the Playground",
+      "desc": "If at least @MinNumFamilyMembers@ Family members are alive after @TimeRequirement@ seconds in combat or at the end of combat, gain a random copy of a Vander, Powder, or Violet. Gain a Powder and Violet."
+    },
+    {
+      "name": "Dominator Crown",
+      "desc": "Gain a Dominator Emblem, a Protector's Vow, and a Blitzcrank."
+    },
+    {
+      "name": "War for the Undercity",
+      "desc": "Everytime you choose to save your Shimmer on a Black Market, heal @Heal@ player health and gain @Gold@ gold. Gain a Renni."
+    },
+    {
+      "name": "Rebel Crown",
+      "desc": "Gain a Rebel Emblem, a Jeweled Gauntlet, and an Akali."
+    },
+    {
+      "name": "Visionary Crest",
+      "desc": "Gain a Visionary Emblem and a Renata Glasc."
+    },
+    {
+      "name": "Combat Medic",
+      "desc": "Gain a Steb. Your strongest Steb's Ability's Mana cost is reduced by @ManaReduction@, but no longer heals. Steb's spell grants @TOOLTIPONLYOmnivamp@% Omnivamp and strikes 3 times, each dealing @TOOLTIPONLYModifiedDamage*100@%."
+    },
+    {
+      "name": "A Change Of Fate",
+      "desc": "Gain a Blue Buff. After starting a round with @RoundGold@ gold and winning a player combat, gain a Mel and a Hextech Gunblade.<br><br><rules>Tasks can be completed in any order.</rules>"
+    },
+    {
+      "name": "Rocket Collection+",
+      "desc": "Artillerist rockets deal @IncreasedRocketDamage*100@% increased damage. Every @RocketDamageThreshold@ rockets your Artillerists fire, gain a Collector (max @MaxItems@). Gain a Tristana and Urgot. (Rockets Fired: @TFTUnitProperty.item:TFT13_Augment_Artillerist_TotalDamage@)"
+    },
+    {
+      "name": "Bruiser Crest",
+      "desc": "Gain a Bruiser Emblem and a Sett."
+    },
+    {
+      "name": "Sorcerer Crest",
+      "desc": "Gain a Sorcerer Emblem and a Vladimir."
+    },
+    {
+      "name": "Pit Fighter Crest",
+      "desc": "Gain a Pit Fighter Emblem and an Urgot."
+    },
+    {
+      "name": "Conqueror Crest",
+      "desc": "Gain a Conqueror Emblem and a Rell."
+    },
+    {
+      "name": "Trolling",
+      "desc": "Gain a Trundle. Your strongest Trundle's Ability no longer heals, but grants him @TOOLTIPONLYAS@% Attack Speed for @TOOLTIPONLYDuration@ seconds, and permanently grants him @TOOLTIPONLYADPerCast@% Attack Damage. His maximum mana is reduced by @ManaReduction@."
+    },
+    {
+      "name": "Ambusher Crown",
+      "desc": "Gain an Ambusher Emblem, a Hand of Justice, and a Camille."
+    },
+    {
+      "name": "Trait: Menaces",
+      "desc": "While fielded with Silco, Powder gains Dominator, but no longer benefits from Family. When her monkey explodes, it creates @TOOLTIPONLYNumMonstrosities@ of Silco's monstrosities.<br><br>Gain a 2-star Powder and a Silco."
+    },
+    {
+      "name": "Guided Anomaly",
+      "desc": "Gain @FreeAnomalyRerolls@ free Anomaly rerolls. Unused rerolls are converted to gold. Gain @InitialGold@ gold now."
+    },
+    {
+      "name": "Training Arc",
+      "desc": "Pit Fighters permanently gain @ADPerLoss*100@% Attack Damage if they lost the last combat. If they won, gain @HealthPerWin@ Health instead. Gain an Urgot."
+    },
+    {
+      "name": "Chem-Baron Crown",
+      "desc": "Gain a Chem-Baron Emblem, a Nashor's Tooth, and a Smeech."
+    },
+    {
+      "name": "Blade Dance",
+      "desc": "Gain an Irelia. Your strongest Irelia gains @TOOLTIPBonusAS*100@% Attack Speed and gains a brand new Ability that dashes her between two targets, dealing physical damage to both."
+    },
+    {
+      "name": "Trait: Martial Law",
+      "desc": "When Ambessa casts, Caitlyn fires an empowered attack at the target, dealing @TOOLTIPONLYCAITAD@% damage. Ambessa gains @TOOLTIPONLYADSHARE@% of Caitlyn's Attack Damage.<br><br>Gain a Caitlyn and Ambessa."
+    },
+    {
+      "name": "Sentinel Crown",
+      "desc": "Gain a Sentinel Emblem, a Crownguard, and a Loris."
+    },
+    {
+      "name": "Academy Crest",
+      "desc": "Gain an Academy Emblem and a Leona."
+    },
+    {
+      "name": "Artillerist Crest",
+      "desc": "Gain an Artillerist Emblem and a Tristana."
+    },
+    {
+      "name": "Dominator Crest",
+      "desc": "Gain a Dominator Emblem and a Blitzcrank."
+    },
+    {
+      "name": "Paint the Town Blue",
+      "desc": "When the first @NumOfUnits@ Rebels die each combat, summon a copy of themselves that is one-star lower with @ReducedHealth@ less Health. Gain an Akali and an Irelia."
+    },
+    {
+      "name": "Automata Crest",
+      "desc": "Gain an Automata Emblem and a Nocturne."
+    },
+    {
+      "name": "Experiment Crown",
+      "desc": "Gain an Experiment Emblem, a Bloodthirster, and an Urgot."
+    },
+    {
+      "name": "Fractured Crystals",
+      "desc": "When an Automata champion fires their blast, they fire a second blast at the closest enemy dealing @Percentage*100@% of the original damage. Gain an Amumu and Nocturne."
+    },
+    {
+      "name": "Scrap Crest",
+      "desc": "Gain a Scrap Emblem and a Ziggs."
+    },
+    {
+      "name": "Ekko's Boon",
+      "desc": "Gain the Anomaly, an item which grants units a powerful evolution depending on their role. Gain @NumRemovers_TOOLTIPONLY@ Magnetic Removers."
+    },
+    {
+      "name": "Soraka's Boon",
+      "desc": "Your team gains @HealthPerTacHealth@ Health for each missing player health. At the start of each player combat, gain an additional @Heal@ player health."
+    },
+    {
+      "name": "Anima Commander",
+      "desc": "Gain a Briar, a Jinx, and an Illaoi. Increase your current and max player Health by @PlayerHealth@."
+    },
+    {
+      "name": "Shieldmaiden",
+      "desc": "Gain a Leona. Your strongest Leona becomes an Attack Fighter that dashes through enemies to deal physical damage, stunning the first target hit."
+    },
+    {
+      "name": "Concentration",
+      "desc": "Conduit Abilities last @PowerMin@% to @PowerMax@% longer, depending on the Ability. Gain a Zoe and a Mordekaiser."
+    },
+    {
+      "name": "Aurelion Sol's Boon",
+      "desc": "Choose 1 of @NumQuestOptions_TOOLTIPONLY@ quests to prove yourself to Aurelion Sol.<br><br>Chosen Quest: @TFTUnitProperty.item:TFT17_Augment_AurelionSolGodAugment@"
+    },
+    {
+      "name": "Your team gains @SmallQuestADAP@ Attack Damage and Ability Power.",
+      "desc": "Your team gains @SmallQuestADAP@ Attack Damage and Ability Power."
+    },
+    {
+      "name": "After @MedQuestRounds@ player combats, gain a completed item anvil and @MedQuestGold@ gold.",
+      "desc": null
+    },
+    {
+      "name": "After @LargeQuestRounds@ player combats, gain +1 to all non-unique traits.",
+      "desc": null
+    },
+    {
+      "name": "Heat Death",
+      "desc": "Gain a Mordekaiser. Your strongest Mordkaiser becomes a Magic Fighter with a slowly growing aura that deals damage over time."
+    },
+    {
+      "name": "Invader Zed",
+      "desc": "Gain a Spear of Shojin. On Stage @StageNum@-@RoundNum@, gain a Zed. After receiving Zed, he can then appear in your shops.<br><br>Zed is a 5-cost Attack Fighter that creates clones of himself."
+    },
+    {
+      "name": "Ahri's Boon",
+      "desc": "Your team gains @ADAPPerLevel@% Attack Damage and Ability Power per level. Gain @XP@ XP each round for the rest of the game."
+    },
+    {
+      "name": "Timestream",
+      "desc": "Your team gains @TeamwideHealth@ Health. Timebreakers gain @Health@ Health and @AttackSpeed@% Attack Speed every time you reroll (including free rerolls). Gain an Ezreal and a Pantheon.<br><br>(Health: @TFTUnitProperty.:TFT17_Augment_Timebreaker_Timestream_HP@, Attack Speed: @TFTUnitProperty.:TFT17_Augment_Timebreaker_Timestream_AS*100@%)"
+    },
+    {
+      "name": "Boon of Resurrection",
+      "desc": "The first time you would be eliminated, instead remain at 1 Health"
+    },
+    {
+      "name": "Divine Amendment",
+      "desc": "Arbiters add a second effect to their law.<br>Gain a Leona and a Zoe."
+    },
+    {
+      "name": "Stellar Combo",
+      "desc": "Gain an Aatrox. Your strongest Aatrox becomes an Attack Fighter with an ability that swaps between three different strikes."
+    },
+    {
+      "name": "Yasuo's Share The Spotlight",
+      "desc": "Yasuo's hexes also affect adjacent units at @Effectiveness*100@% effectiveness."
+    },
+    {
+      "name": "Termeepnal Velocity",
+      "desc": "Gain a Poppy. Your strongest Poppy becomes a ranged Attack Caster that flings a high-velocity Meep at her target."
+    },
+    {
+      "name": "The Big Bang",
+      "desc": "Gain a Meepsie. Your strongest Meepsie becomes a Magic Fighter that leaps to a nearby hex to deal damage in a large radius."
+    },
+    {
+      "name": "Contract Killer",
+      "desc": "Gain a Pyke. Your strongest Pyke becomes an Attack Fighter, generates gold on team takedown, and gains a reset on-kill Ability."
+    },
+    {
+      "name": "Yasuo's Golden Hex",
+      "desc": "Paint a Golden Hex. The unit in the hex gains @BonusHealth@ health, @AttackSpeed*100@% attack speed, and drops @Gold@ gold on kill."
+    },
+    {
+      "name": "Thresh's Boon",
+      "desc": "Each round, roll a die. Get a bonus based on that roll.<br><br><rules><br>Health: @TFTUnitProperty.item:TFT17_ThreshGodAugment_Health@<br>Attack Speed: @TFTUnitProperty.item:TFT17_ThreshGodAugment_AttackSpeed@%<br></rules>"
+    },
+    {
+      "name": "Reach for the Stars",
+      "desc": "Gain a Jax. Your strongest Jax becomes a Magic Fighter that deal bonus magic damage on attack and gains stacking Attack Speed on cast."
+    },
+    {
+      "name": "Sniper's Nest",
+      "desc": "Snipers gain @DamageAmp@% Damage Amp for each combat fought from the same starting hex, up to @MaxAmp@%. Gain an Ezreal and a Gnar."
+    },
+    {
+      "name": "Apotheotic Forge",
+      "desc": "Choose 1 of 4 Divine Artifacts.<br><br><rules>Artifacts are more powerful items with a unique effect.</rules>"
+    },
+    {
+      "name": "Shepherd's Song",
+      "desc": "On Stage @StageNum@-@RoundNum@, gain a Sona and a Shepherd Emblem. "
+    },
+    {
+      "name": "TFT17_Augment_Psionic_EmergencySupplies_Name",
+      "desc": "TFT17_Augment_Psionic_EmergencySupplies_Desc"
+    },
+    {
+      "name": "Evelynn's Boon",
+      "desc": "Your team gains @Durability*100@% Durability. Lose an additional @HP@ Tactician Health when you lose combat."
+    },
+    {
+      "name": "Tour of the Galaxy",
+      "desc": "Voyagers gain @HP@ Health, @AD*100@% Attack Damage, and @AP@% Ability Power, increased by @IncPercent*100@% each time you fight a new player. You prefer to fight players you haven't fought recently. Gain a Pyke and a Meepsie."
+    },
+    {
+      "name": "Meep King",
+      "desc": "Gain one of the four Meeplords.<br><br><rules>(Power scales with Stage.)</rules>"
+    },
+    {
+      "name": "Bonk!",
+      "desc": "Gain a Nasus. Your strongest Nasus becomes an Attack Fighter with a single target Ability that gets stronger with each kill."
+    },
+    {
+      "name": "Kayle's Boon",
+      "desc": "For each unique completed item on your team, your team gains @Health@ Health, @AD*100@% Attack Damage, and @AP@% Ability Power."
+    },
+    {
+      "name": "Yasuo's Boon",
+      "desc": "Increase the power of Yasuo's hexes by @Effectiveness*100@%. If you only have 2 hexes, gain @GoldIfTwo@ gold."
+    },
+    {
+      "name": "Boon of the Scrapper",
+      "desc": "Combat start: Up to @NumComponents@ components temporarily turn into completed items. Gain @NumRemovers@ removers and a salvager.<br><br><rules>Salvagers allow you to break completed items into components</rules>"
+    },
+    {
+      "name": "Self Destruct",
+      "desc": "Gain a Gragas. Your strongest Gragas becomes a Magic Fighter with a massive explosion, but also damages himself."
+    },
+    {
+      "name": "Neutron Star",
+      "desc": "Every star level of unique Dark Star units you field increases the execute threshold by @PercentPerLevel*100@%. Gain a Cho'gath and Lissandra.<br><br>Bonus Execute Percent: @TFTUnitProperty.item:TFT17_Augment_DarkStar_NeutronStar_BonusExecutePercent*100@%"
+    },
+    {
+      "name": "Divine Paladins",
+      "desc": "Vanguard shields are @PercentStronger*100@% stronger and explode when broken, dealing @Damage@ magic damage split between enemies in a @Hex@-hex radius."
+    },
+    {
+      "name": "Varus's Boon",
+      "desc": "Your team gains @Health@ health for each total star level in your army, and your 5 cost odds increase by @PercentIncrease@%."
+    },
+    {
+      "name": "Blood Price",
+      "desc": "Gain @Health@ Tactician Health. Your rightmost shop slot costs Tactician Health instead of gold."
+    },
+    {
+      "name": "Lift Off",
+      "desc": "At the start of each round, if the combined Health of all your unique Brawlers is high enough, gain a reward and increase the threshold (up to four times). Gain a Cho'Gath and a Gragas.<br><br>@TFTUnitProperty.item:TFT17_Augment_Weightlifting_RewardName@@TFTUnitProperty.item:TFT17_Augment_Weightlifting_CurrentHealth@ / @TFTUnitProperty.item:TFT17_Augment_Weightlifting_MaxHealth@ "
+    },
+    {
+      "name": "Loot Singularity",
+      "desc": "When the Black Hole consumes enemies, it turns them into space matter. After acquiring enough, the Black Hole turns it into loot! Gain a Cho'gath and a Lissandra.<br><br><ShowIf.TFT17_Augment_DarkStar_WhiteHole_IsActive><rules>Space matter and loot quality increase each time. Gain @TwoPiecePoints@/@FourPiecePoints@/@SixPiecePoints@ space matter depending on Dark Star breakpoint.</rules><br><br>Space Matter: @TFTUnitProperty.item:TFT17_Augment_DarkStar_WhiteHole_CurrentStacks@ / @TFTUnitProperty.item:TFT17_Augment_DarkStar_WhiteHole_StacksToNextCashout@</ShowIf.TFT17_Augment_DarkStar_WhiteHole_IsActive>"
+    },
+    {
+      "name": "Heart of the Swarm",
+      "desc": "All 3-star champions now count towards Swarmling power. At level @LevelRequirement@, while fielding @Num3StarUnits@ unique 3-star champions, Primordians summon the Apex Primordian. Gain 3 Primordian Champions and 2 Tiny Duplicators.<br><br>Unique 3-Star Champions Fielded: @TFTUnitProperty.item:TFT17_Augment_PrimordianPrismaticAugment_TotalStarredUnits@ / @Num3StarUnits@<br><br>Levels: @TFTUnitProperty.item:TFT17_Augment_PrimordianPrismaticAugment_TotalLevel@ / @LevelRequirement@"
+    },
+    {
+      "name": "Amplify II",
+      "desc": "Your team gains @CritDamage@% Critical Strike Damage."
+    },
+    {
+      "name": "Amplify III",
+      "desc": "Your team gains @CritDamage@% Critical Strike Damage."
+    },
+    {
+      "name": "Frequent Flier",
+      "desc": "After you reroll your Shop @Tier1Rolls@ times, rerolls only cost @RefreshCost@ gold.<br><br>(Rerolls this game: @TFTUnitProperty.item:TFT9_JustKeepRollingRolls@)"
+    },
+    {
+      "name": "Team Building",
+      "desc": "Gain a Lesser Champion Duplicator. Gain another after @PlayerCombatNum@ player combats.<br><br><rules>This item allows you to copy a 3-cost or less champion.</rules>"
+    },
+    {
+      "name": "Pumping Up III",
+      "desc": "Your team gains @BaseAS@% Attack Speed. After each round, they gain @IncreasePerRound@% more. (Current Attack Speed: @TFTUnitProperty.item:TFT9_PumpingUp3Rounds@%)"
+    },
+    {
+      "name": "Long Distance Pals",
+      "desc": "Combat start: Your 2 units furthest from each other form a bond, sharing @PercentShare*100@% of their Armor, Magic Resist, Attack Damage, and Ability Power with each other."
+    },
+    {
+      "name": "Gadgeteen Spirit",
+      "desc": "Combat start: Distribute @numitems@ temporary items to the champions with the fewest items."
+    },
+    {
+      "name": "Pumping Up I",
+      "desc": "Your team gains @BaseAS@% Attack Speed. After each round, they gain @IncreasePerRound@% more. (Current Attack Speed: @TFTUnitProperty.item:TFT9_PumpingUpRounds@%)"
+    },
+    {
+      "name": "Broken Trade Sector",
+      "desc": "Gain a free Shop reroll now, and every @RoundsPerRefresh@ player combats."
+    },
+    {
+      "name": "Spectral Supplies",
+      "desc": "Combat start: Distribute @numitems@ temporary items to the champions with the fewest items."
+    },
+    {
+      "name": "Guinsoo's Large Bead",
+      "desc": "Your attacks cannot critically strike, but deal magic damage equal to @CritConversion*100@% of your critical strike chance on hit."
+    },
+    {
+      "name": "Think Inside The Box III",
+      "desc": "Units that don't start combat on the edge of your board gain @AP*100@% Ability Power and @Health@ Health. "
+    },
+    {
+      "name": "Think Inside The Box II",
+      "desc": "Units that don't start combat on the edge of your board gain @AP*100@% Ability Power and @Health@ Health. "
+    },
+    {
+      "name": "Stationary Support I",
+      "desc": "After @PlayerCombatRounds@ player combats, gain @NumOfDummies@ Training Dummy(s) with @NumOfItems@ permanently attached Support item(s)."
+    },
+    {
+      "name": "Berserkers III",
+      "desc": "Your units gain @AttackSpeed*100@% Attack Speed per @MissingHealthPercent*100@% missing health."
+    },
+    {
+      "name": "All Natural III",
+      "desc": "Champions that aren't holding items gain @health@ Health and heal for @Healing*100@% of their max Health each second."
+    },
+    {
+      "name": "Magical Journey++",
+      "desc": "After each carousel, randomly gain @XP@ XP or @Rerolls@ free rerolls. Then, randomly gain one of these effects again."
+    },
+    {
+      "name": "Missing Link",
+      "desc": "After you reroll your Shop @RerollAmount@ times, gain a copy of each @UnitCost@-cost champion. <br><br>(Rerolls this game: @TFTUnitProperty.item:TFT9_JackpotRolls@)"
+    },
+    {
+      "name": "Money Laundering",
+      "desc": "You earn no interest but at the start of every player combat round gain @Gold@ gold per @UnitsPerGold@ units on your bench."
+    },
+    {
+      "name": "Level Up.",
+      "desc": "Gain [newvarplz] XP now. When you buy XP, gain @XP@ more for free."
+    },
+    {
+      "name": "Executioner I",
+      "desc": "Your team executes enemies below @Healththreshold@% Health on hit. Executions have a @GoldChance@% chance to drop @goldgenerated@ gold."
+    },
+    {
+      "name": "Magical Journey",
+      "desc": "After each carousel, randomly gain @XP@ XP or @Rerolls@ free rerolls. Then, randomly gain one of these effects again."
+    },
+    {
+      "name": "Return on Investment",
+      "desc": "When you reroll your Shop @RollCount@ times, gain a Tactician's Crown.<br><br>(Refreshes this game: @TFTUnitProperty.item:TFT9_ReturnOnInvestmentRolls@)"
+    },
+    {
+      "name": "Cosmic Wisdom I",
+      "desc": "Buying XP now costs @InitialCost@ gold. Every time you buy XP this turn, increase the cost by @increase@ to a max of @MaxCost@. You can now reach level 10."
+    },
+    {
+      "name": "Double Equipment",
+      "desc": "Gain two copies of a random component."
+    },
+    {
+      "name": "Lock Step",
+      "desc": "Round start: If your last opponent was higher leveled than you, gain @Experience@ XP. Otherwise, gain @Gold@ gold."
+    },
+    {
+      "name": "Sentinel's Shield",
+      "desc": "The unit with with the highest Attack Speed gains a @Shield@ Shield for @Duration@ seconds that grants @AttackSpeed*100@% stacking Attack Speed. When the shield is destroyed or expires, it will bounce to the ally with the lowest percent Health and renew."
+    },
+    {
+      "name": "On a Roll",
+      "desc": "Whenever you star up a champion, gain up to @TurnLimit@ free Shop rerolls per round. Gain @Gold@ gold."
+    },
+    {
+      "name": "Edgy II",
+      "desc": "Units that start combat on the edge of your board gain @AD*100@% Attack Damage and @AS*100@% Attack Speed."
+    },
+    {
+      "name": "Cosmic Wisdom II",
+      "desc": "Buying XP now costs @InitialCost@ gold. Every time you buy XP this turn, increase the cost by @increase@ to a max of @MaxCost@. You can now reach level 10."
+    },
+    {
+      "name": "Edgy III",
+      "desc": "Units that start combat on the edge of your board gain @AD*100@% Attack Damage and @AS*100@% Attack Speed."
+    },
+    {
+      "name": "Chemtech Overdrive",
+      "desc": "Open @NumHexes@ portals to Zaun on random hexes in the second row. Any unit that starts combat in a portal gains @Health@ Health and @AttackSpeed*100@% Attack Speed, and drops @Gold@ gold on death."
+    },
+    {
+      "name": "Edgy I",
+      "desc": "Units that start combat on the edge of your board gain @AD*100@% Attack Damage and @AS*100@% Attack Speed."
+    },
+    {
+      "name": "Magical Journey+",
+      "desc": "After each carousel, randomly gain @XP@ XP or @Rerolls@ free rerolls. Then, randomly gain one of these effects again."
+    },
+    {
+      "name": "Executioner III",
+      "desc": "Your team executes enemies below @Healththreshold@% Health on hit. Executions have a @GoldChance@% chance to drop @goldgenerated@ gold."
+    },
+    {
+      "name": "Phreaky Friday",
+      "desc": "Gain an Infinity Force. After @CombatNum@ player combats, gain another.<br><br><rules>Infinity Force: Artifact that offers tons of offensive and defensive stats</rules>"
+    },
+    {
+      "name": "Coinpurse I",
+      "desc": "Gain @AugmentGold@ gold."
+    },
+    {
+      "name": "Coinpurse II",
+      "desc": "Gain @AugmentGold@ gold."
+    },
+    {
+      "name": "Coinpurse III",
+      "desc": "Gain @AugmentGold@ gold."
+    },
+    {
+      "name": "Execute",
+      "desc": "If a champion's target is below @hppercent@% Health, they deal @damageamp@% more damage."
+    },
+    {
+      "name": "Think Inside The Box I",
+      "desc": "Units that don't start combat on the edge of your board gain @AP*100@% Ability Power and @Health@ Health. "
+    },
+    {
+      "name": "Coinpurse I +",
+      "desc": "Gain @AugmentGold@ gold."
+    },
+    {
+      "name": "Patient Study I",
+      "desc": "After player combat, gain @winxp@ XP if you won or @lossxp@ XP if you lost."
+    },
+    {
+      "name": "Guild of Thieves",
+      "desc": "Your champions always have Thieves' Gloves. Your current items are removed, and whenever you would gain an item, you instead gain @GoldAmount@ gold. "
+    },
+    {
+      "name": "Patient Study III",
+      "desc": "After player combat, gain @winxp@ XP if you won or @lossxp@ XP if you lost."
+    },
+    {
+      "name": "Action Surge III",
+      "desc": "After @CombatDuration@ seconds of combat, your team gains @AttackSpeedBoost*100@% Attack Speed for @AttackSpeedDuration@ seconds."
+    },
+    {
+      "name": "Action Surge II",
+      "desc": "After @CombatDuration@ seconds of combat, your team gains @AttackSpeedBoost*100@% Attack Speed for @AttackSpeedDuration@ seconds."
+    },
+    {
+      "name": "Coinpurse II +",
+      "desc": "Gain @AugmentGold@ gold."
+    },
+    {
+      "name": "Learning Potential",
+      "desc": "After each player combat, gain @Experience@ XP per @NumTraitsPerExp@ inactive traits on your board.<br><br><tftitemrules>Inactive Traits: @TFTUnitProperty.item:TFT9_Augment_LearningPotential_TraitNum@</tftitemrules>"
+    },
+    {
+      "name": "Nuts and Bolts III",
+      "desc": "Gain @NumComponents@ item component(s) and @numreforgers@ Reforger(s)."
+    },
+    {
+      "name": "Nuts and Bolts II",
+      "desc": "Gain @NumComponents@ item component(s) and @numreforgers@ Reforger(s)."
+    },
+    {
+      "name": "Nuts and Bolts I",
+      "desc": "Gain @NumComponents@ item component(s) and @numreforgers@ Reforger(s)."
+    },
+    {
+      "name": "Get Jinxed!",
+      "desc": "After @Delay@ seconds of combat, a Super Mega Death Rocket crashes into the largest clump of enemy units, dealing @Stage2Damage@-@Stage6Damage@ depending on the current stage. Enemies hit have their healing reduced by @GrievousWoundsPercent@% for @Duration@ seconds."
+    },
+    {
+      "name": "Berserkers I",
+      "desc": "Your units gain @AttackSpeed*100@% Attack Speed per @MissingHealthPercent*100@% missing health."
+    },
+    {
+      "name": "Knowledge Download III+",
+      "desc": "Gain @Experience@ XP."
+    },
+    {
+      "name": "Phreaky Friday +",
+      "desc": "Gain an Infinity Force. After @CombatNum@ player combats, gain another.<br><br><rules>Infinity Force: Artifact that offers tons of offensive and defensive stats</rules>"
+    },
+    {
+      "name": "Blood Price II",
+      "desc": "Your team gains @AttackSpeed*100@% Attack Speed for each @Health@ missing player health."
+    },
+    {
+      "name": "Blood Price III",
+      "desc": "Your team gains @AttackSpeed*100@% Attack Speed for each @Health@ missing player health."
+    },
+    {
+      "name": "Blood Price I",
+      "desc": "Your team gains @AttackSpeed*100@% Attack Speed for each @Health@ missing player health."
+    },
+    {
+      "name": "Pumping Up II",
+      "desc": "Your team gains @BaseAS@% Attack Speed. After each round, they gain @IncreasePerRound@% more. (Current Attack Speed: @TFTUnitProperty.item:TFT9_PumpingUp2Rounds@%)"
+    },
+    {
+      "name": "Action Surge",
+      "desc": "After @CombatDuration@ seconds of combat, your team gains @AttackSpeedBoost*100@% Attack Speed for @AttackSpeedDuration@ seconds."
+    },
+    {
+      "name": "Level Up?",
+      "desc": "Gain [newvarplz] XP now. When you buy XP, gain @XP@ more for free."
+    },
+    {
+      "name": "Coinpurse III +",
+      "desc": "Gain @AugmentGold@ gold."
+    },
+    {
+      "name": "Unburdened III",
+      "desc": "Your units without items equipped gain @AttackSpeed*100@% Attack Speed."
+    },
+    {
+      "name": "Latent Forge",
+      "desc": "After @NumberOfCombats@ player combats, gain an Artifact anvil. <br><br><rules>The anvil offers 4 choices. Artifacts are more powerful items with a unique effect.</rules>"
+    },
+    {
+      "name": "Conditioning I",
+      "desc": "Your team permanently gains @healthperstack@ max Health every @secondspertrigger@ seconds in combat. Combat start: Your team gains @StartingHealth@ bonus max Health."
+    },
+    {
+      "name": "Conditioning II",
+      "desc": "Your team permanently gains @healthperstack@ max Health every @secondspertrigger@ seconds in combat. Combat start: Your team gains @StartingHealth@ bonus max Health."
+    },
+    {
+      "name": "Conditioning III",
+      "desc": "Your team permanently gains @healthperstack@ max Health every @secondspertrigger@ seconds in combat. Combat start: Your team gains @StartingHealth@ bonus max Health."
+    }
+  ]
+}
