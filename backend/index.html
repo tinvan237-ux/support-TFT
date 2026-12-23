@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.json" />
+  <title>TFT Helper</title>
+  <style>
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { margin: 0; background: #0f172a; color: #f8fafc; padding: 16px; padding-bottom: 40px; }
+    h1 { font-size: 20px; margin: 0 0 4px; color: #38bdf8; }
+    .sub { font-size: 12px; color: #94a3b8; margin-bottom: 16px; }
+    .card { background: #1e293b; border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+    label { display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px; }
+    input, select {
+      width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #334155;
+      background: #0f172a; color: #fff; font-size: 15px; margin-bottom: 10px;
+    }
+    .row { display: flex; gap: 10px; }
+    .row > div { flex: 1; }
+    button {
+      width: 100%; padding: 12px; border-radius: 10px; border: none;
+      background: #0284c7; color: #fff; font-size: 16px; font-weight: 600;
+    }
+    .comp { border-left: 4px solid #38bdf8; padding-left: 10px; margin-top: 12px; }
+    .comp-title { font-weight: 600; font-size: 15px; }
+    .comp-meta { font-size: 12px; color: #94a3b8; margin-top: 3px; }
+    .badge { display: inline-block; background: #0f172a; color: #7dd3fc; padding: 2px 7px; border-radius: 6px; font-size: 11px; margin: 4px 4px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>TFT Companion</h1>
+  <div class="sub" id="status">Đang tải dữ liệu mùa mới...</div>
+
+  <div class="card">
+    <div class="row">
+      <div>
+        <label>Vòng đấu</label>
+        <select id="stage">
+          <option value="2-1">2-1</option>
+          <option value="3-2" selected>3-2</option>
+          <option value="4-2">4-2</option>
+          <option value="5-1">5-1</option>
+        </select>
+      </div>
+      <div>
+        <label>Cấp độ</label>
+        <input id="level" type="number" min="3" max="10" value="7" />
+      </div>
+      <div>
+        <label>Vàng</label>
+        <input id="gold" type="number" min="0" max="200" value="40" />
+      </div>
+    </div>
+
+    <label>Tướng đang có (cách nhau bằng dấu phẩy)</label>
+    <input id="units" type="text" placeholder="Ví dụ: Ahri, Leona, Jinx" />
+    <button onclick="recommend()">Gợi ý đội hình & kinh tế</button>
+  </div>
+
+  <div class="card" id="resultCard" style="display:none;">
+    <div id="econAdvice" style="font-size:14px; color:#fde047; margin-bottom:8px; font-weight:600;"></div>
+    <div id="results"></div>
+  </div>
+
+  <script>
+    let staticData = null;
+    let metaData = null;
+
+    async function init() {
+      try {
+        const [sRes, mRes] = await Promise.all([
+          fetch("./data/tft_static.json"),
+          fetch("./data/meta_stats.json")
+        ]);
+        staticData = await sRes.json();
+        metaData = await mRes.json();
+        document.getElementById("status").textContent =
+          `Mùa ${staticData.set_key} (${staticData.set_name}) • ${staticData.champions.length} tướng`;
+      } catch (e) {
+        document.getElementById("status").textContent = "Chưa có file data/. Hãy chạy GitHub Action trước.";
+      }
+    }
+
+    function recommend() {
+      if (!metaData) return;
+      const stage = document.getElementById("stage").value;
+      const level = Number(document.getElementById("level").value);
+      const gold = Number(document.getElementById("gold").value);
+      const owned = document.getElementById("units").value
+        .split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
+
+      const econAdvice = (gold >= 30 && level < 😎
+        ? "Kinh tế: Nên lên cấp hoặc roll giữ máu."
+        : "Kinh tế: Giữ lợi tức / roll ổn định.";
+
+      const econScore = (gold >= 30 && level >= 7) ? 0.9 : (gold < 10 ? 0.45 : 0.7);
+      const ranked = Object.entries(metaData.comps || {}).map(([name, st]) => {
+        const core = (st.core_units || []).map(u => u.toLowerCase());
+        const matched = core.filter(u => owned.includes(u));
+        const overlap = core.length ? matched.length / core.length : 0;
+        const score = 0.45 * (st.bayesian_top4 || 0.5) + 0.40 * overlap + 0.15 * econScore;
+        return { name, score, st, matched };
+      }).sort((a, b) => b.score - a.score);
+
+      document.getElementById("econAdvice").textContent = econAdvice;
+      document.getElementById("results").innerHTML = ranked.slice(0, 5).map(r => `
+        <div class="comp">
+          <div class="comp-title">${r.name} — Điểm ${(r.score * 100).toFixed(0)}</div>
+          <div class="comp-meta">Top 4: ${((r.st.top4_rate || 0) * 100).toFixed(1)}% • TB: ${r.st.avg_placement ?? "-"}</div>
+          <div>${(r.st.core_units || []).map(u => `<span class="badge">${u}</span>`).join("")}</div>
+        </div>
+      `).join("");
+      document.getElementById("resultCard").style.display = "block";
+    }
+
+    init();
+  </script>
+</body>
+</html>
